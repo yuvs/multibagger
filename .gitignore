@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# uv
+.python-version
+
+# Runtime state and generated output
+state/*.json
+reports/*.md
+
+# macOS
+.DS_Store
+
+# Secrets
+.env

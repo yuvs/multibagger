@@ -1,0 +1,87 @@
+# ============================================================
+# Multibagger screening system — configuration
+# All tunable knobs live here. Agents read this; they don't
+# hardcode thresholds.
+# ============================================================
+
+# ---- Stage 2: Universe Filter (deterministic numeric gates) ----
+# A ticker must pass ALL hard gates to reach the shortlist.
+# These are deliberately loose; tighten as you learn.
+universe_filter:
+  max_market_cap_usd: 20_000_000_000   # 10x headroom: a $20B co -> $200B is a stretch ceiling
+  min_market_cap_usd: 50_000_000       # avoid micro-caps / shells
+  # Revenue growth gate is SOFT for pre-revenue sectors (see note).
+  # If revenue < min_revenue_for_growth_gate, the growth gate is skipped
+  # and the name is tagged 'pre_revenue' for Stage 3 to handle.
+  min_revenue_for_growth_gate: 10_000_000
+  min_forward_revenue_growth: 0.25     # 25% — only applied to revenue-generating names
+  min_gross_margin: -0.60              # allow deeply negative (turnarounds) but flag in quality overlay
+  # Liquidity/solvency sanity gates
+  max_net_debt_to_liquidity: 3.0       # net debt should not dwarf liquidity
+
+# ---- Stage 4: Scoring model ----
+# Weights must sum to 1.0. 'forward_demand' replaces the old single
+# 'forward_revenue_growth' dimension (refinement #1 from the runs):
+# it is itself split into contracted_demand and time_to_revenue.
+scoring:
+  weights:
+    sector_growth: 0.20
+    forward_demand: 0.30      # composite: see forward_demand_sub_weights
+    founder_alignment: 0.15
+    margin_moat: 0.25
+    size_headroom: 0.10
+  forward_demand_sub_weights:
+    contracted_demand: 0.60   # backlog, pipeline, signed GW, RPO, customer concentration
+    time_to_revenue: 0.40     # how soon does demand convert to revenue (sooner = higher)
+  # Scores are 1-5 per dimension.
+  score_scale: [1, 5]
+
+# ---- Quality / Risk overlay (refinement #2 from the runs) ----
+# This is NOT averaged into the score. It travels alongside it as
+# flags + a 0-100 risk number, so a high-scoring turnaround bet
+# (e.g. EOSE) cannot silently outrank a safer compounder.
+quality_overlay:
+  flags:
+    high_dilution:
+      metric: share_count_yoy_growth
+      threshold: 0.15          # >15% YoY share growth -> flag
+    balance_sheet_stress:
+      metric: net_debt_to_liquidity
+      threshold: 1.5
+    going_concern:
+      metric: going_concern_language_present
+      threshold: true
+    related_party_demand:
+      metric: related_party_backlog_share
+      threshold: 0.20          # >20% of backlog from related entities -> flag
+    insider_net_selling:
+      metric: insider_net_sell_ratio_12m
+      threshold: 0.0           # net selling over 12m -> mild flag
+  # risk_score = weighted sum of triggered flags, 0 (clean) - 100 (severe)
+  flag_risk_weights:
+    high_dilution: 30
+    balance_sheet_stress: 25
+    going_concern: 30
+    related_party_demand: 25
+    insider_net_selling: 10
+
+# ---- Orchestrator: cadences & freshness ----
+# Each stage's output is considered stale after max_age_days.
+# Downstream agents refuse to run on stale upstream data.
+freshness:
+  sectors_max_age_days: 30
+  universe_max_age_days: 7
+  company_analysis_max_age_days: 7
+# Event triggers that force re-analysis of a single ticker
+triggers:
+  earnings_window_days: 3      # re-analyze within N days of an earnings date
+  price_move_pct: 0.20         # |move| since last analysis -> re-analyze
+
+# ---- LLM agent runtime ----
+# 'max'  = you run Stage 1/3 via Claude Code on your Max plan, or paste in chat
+# 'api'  = drop in ANTHROPIC_API_KEY for unattended runs (bills per token)
+llm_runtime:
+  mode: max                    # max | api
+  model_hint: claude-opus-4-x  # informational; Claude Code picks the model
+  # When mode == api, the adapter reads ANTHROPIC_API_KEY from env.
+  # When mode == max, NEVER set ANTHROPIC_API_KEY or Claude Code bills the API.

@@ -1,0 +1,10 @@
+[project]
+name = "multibagger"
+version = "0.1.0"
+description = "Multi-agent pipeline for screening 10x-potential stocks"
+requires-python = ">=3.11"
+dependencies = [
+    "pyyaml>=6.0",
+    "yfinance>=0.2.40",
+    "anthropic>=0.40.0",
+]
