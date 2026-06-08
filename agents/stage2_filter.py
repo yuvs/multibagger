@@ -36,6 +36,8 @@ def _gate_report(f: Fundamentals, cfg: dict) -> dict:
     is_pre_revenue = (f.revenue_ttm is None) or (f.revenue_ttm < uf["min_revenue_for_growth_gate"])
     if is_pre_revenue:
         g["revenue_growth"] = True   # skipped — judged later on contracted demand
+    elif f.revenue_growth_lumpy:
+        g["revenue_growth"] = True   # skipped — year-ago quarter inflated by one-time deal payment
     else:
         g["revenue_growth"] = (
             f.revenue_growth_yoy is not None
@@ -52,7 +54,7 @@ def _gate_report(f: Fundamentals, cfg: dict) -> dict:
     ndl = f.net_debt_to_liquidity
     g["solvency"] = (ndl is None or ndl <= uf["max_net_debt_to_liquidity"])
 
-    return {"gates": g, "pre_revenue": is_pre_revenue}
+    return {"gates": g, "pre_revenue": is_pre_revenue, "lumpy_deal_revenue": f.revenue_growth_lumpy}
 
 
 def run(universe_name: str = "universe") -> dict:
@@ -81,6 +83,7 @@ def run(universe_name: str = "universe") -> dict:
             "fundamentals": f.to_dict(),
             "gate_report": rep["gates"],
             "pre_revenue": rep["pre_revenue"],
+            "lumpy_deal_revenue": rep["lumpy_deal_revenue"],
         }
         (shortlist if passed else rejected).append(record)
 
@@ -94,7 +97,12 @@ if __name__ == "__main__":
     result = run()
     print(f"Filtered {result['counts']['in']} -> {result['counts']['shortlisted']} shortlisted")
     for r in result["shortlist"]:
-        tag = " [pre-revenue]" if r["pre_revenue"] else ""
+        tags = []
+        if r["pre_revenue"]:
+            tags.append("pre-revenue")
+        if r["lumpy_deal_revenue"]:
+            tags.append("lumpy-deal-revenue")
+        tag = f" [{', '.join(tags)}]" if tags else ""
         print(f"  PASS {r['ticker']}{tag}")
     for r in result["rejected"]:
         failed = [k for k, v in r["gate_report"].items() if not v]

@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T14:42:38.036483+00:00",
+    "source": "stage3_company_analyst"
+  },
+  "data": {
+    "ticker": "STOK",
+    "dimension_scores": {
+      "sector_growth": 4,
+      "contracted_demand": 3,
+      "time_to_revenue": 2,
+      "founder_alignment": 3,
+      "margin_moat": 2,
+      "size_headroom": 4
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": false,
+      "related_party_backlog_share": 0.0,
+      "insider_net_selling_12m": false
+    },
+    "thesis": "STOK is a high-conviction single-asset binary option: zorevunersen (TANGO ASO for Dravet syndrome) has NEJM-published Phase 1/2a + OLE data and a Biogen ex-US partnership as external clinical validation, with Phase 3 EMPEROR enrollment completing Q2 2026 and data readout mid-2027. If the trial is positive the $1.8B market cap has meaningful upside and the TANGO upregulation platform (haploinsufficiency diseases: KCNQ2, SCN8A, Angelman) opens a pipeline; if negative, $411M cash provides a floor but the stock re-rates sharply lower.",
+    "evidence": [
+      "Phase 3 EMPEROR enrollment (150 patients) completing Q2 2026; data readout mid-2027; rolling NDA submission planned H1 2027 (Stoke IR, Q1 2026 update)",
+      "Phase 1/2a + open-label extension data published in New England Journal of Medicine, March 2026 \u2014 disease modification signal in Dravet syndrome (Quiver/Biogen press release)",
+      "Biogen partnership: ex-US commercialization rights for zorevunersen; Stoke retains US, Canada, Mexico; Biogen upfront payment is the source of the 'lumpy' revenue spike in yfinance data (StockTitan, Q1 2026 10-Q)",
+      "Cash: $411M as of March 31, 2026; management guided runway into 2028, covering potential US launch window (Stoke IR, May 2026)",
+      "Q1 2026 operating expenses: $59.6M ($39.7M R&D, $12M SG&A launch readiness); burn rate ~$238M/year implies ~7 quarters of runway at current burn (Q1 2026 8-K)",
+      "Market cap ~$1.83B (June 2026); Dravet US prevalence ~15,000-25,000 patients; orphan pricing power anticipated (StockAnalysis)"
+    ],
+    "sources": [
+      "https://investor.stoketherapeutics.com/news-releases/news-release-details/stoke-therapeutics-announces-first-quarter-2026-financial",
+      "https://www.quiverquant.com/news/Stoke+Therapeutics+and+Biogen+Announce+Promising+Results+for+Zorevunersen+in+Treating+Dravet+Syndrome,+Supporting+Phase+3+EMPEROR+Study",
+      "https://www.stocktitan.net/sec-filings/STOK/8-k-stoke-therapeutics-inc-reports-material-event-bf0c4d470155.html",
+      "https://aijourn.com/stoke-therapeutics-announces-updates-to-timelines-for-the-completion-of-enrollment-and-a-phase-3-data-readout-from-the-emperor-study-of-zorevunersen-for-the-treatment-of-dravet-syndrome/"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T03:44:33.062088+00:00",
+    "source": "stage3_manual"
+  },
+  "data": {
+    "ticker": "RDW",
+    "dimension_scores": {
+      "sector_growth": 4,
+      "contracted_demand": 4,
+      "time_to_revenue": 4,
+      "founder_alignment": 1,
+      "margin_moat": 2,
+      "size_headroom": 4
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": true,
+      "related_party_backlog_share": 0.0,
+      "insider_net_selling_12m": true
+    },
+    "thesis": "Redwire is a space hardware and infrastructure execution story with genuine contract momentum (57.9% revenue growth, $498M backlog, book-to-bill 1.92), but the capital structure is a serious risk: AE Red Holdings (the SPAC-era sponsor) has disposed of 100M+ shares for $1.1B+ in three months, shares outstanding grew 117% in the past year, and with $145M cash against $155M annual cash burn the company has roughly 11 months of runway\u2014Jefferies downgraded on June 5, 2026 citing these exact concerns. The single biggest risk is that continued dilutive financing to fund operations destroys any per-share upside from the operating business.",
+    "evidence": [
+      "Q1 2026 revenue $97M (+57.9% YoY); 2026 guidance $450-500M; backlog $498M (record), book-to-bill 1.92 \u2014 RDW Form 8-K, May 2026",
+      "AE Red Holdings sold 100.6M shares for ~$1.13B over ~3 months; shares outstanding +117% YoY \u2014 StocksToTrade, Fintel, April-June 2026",
+      "$155M cash burn last 12 months; $145M cash on hand \u2248 11 months runway \u2014 Simply Wall St Health, June 2026",
+      "Jefferies downgraded RDW on June 3-5, 2026 citing momentum cooling and insider sale overhang",
+      "Balance sheet simplified in early 2026: $17M+ annualized interest savings from debt restructuring \u2014 RDW Form 8-K/A, Feb 2026",
+      "Prior going concern language in FY2025 filings; de-risked somewhat by debt restructuring but cash runway remains critical"
+    ],
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001819810/000181981026000060/exhibit991redwire03312026e.htm",
+      "https://stockstotrade.com/news/redwire-corporation-rdw-news-2026_06_03/",
+      "https://stockstotrade.com/news/redwire-corporation-rdw-news-2026_06_05/",
+      "https://simplywall.st/stocks/us/capital-goods/nyse-rdw/redwire/health",
+      "https://247wallst.com/investing/2026/06/06/redwire-is-a-contract-success-story-youll-regret-not-buying-on-the-next-dip/"
+    ]
+  }
+}

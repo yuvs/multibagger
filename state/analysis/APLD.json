@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T04:12:42.577681+00:00",
+    "source": "stage3_manual"
+  },
+  "data": {
+    "ticker": "APLD",
+    "dimension_scores": {
+      "sector_growth": 5,
+      "contracted_demand": 5,
+      "time_to_revenue": 4,
+      "founder_alignment": 2,
+      "margin_moat": 2,
+      "size_headroom": 4
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": false,
+      "related_party_backlog_share": 0.0,
+      "insider_net_selling_12m": true
+    },
+    "thesis": "Applied Digital is a high-leverage execution bet on AI infrastructure buildout: it has $16B in contracted revenue ($11B CoreWeave, $5.5B from an investment-grade hyperscaler, total $31B with options) against a current market cap of ~$3-6B, and Q2 FY2026 revenue grew 250% YoY to $126.6M. The primary risk is the capital structure \u2014 the company is burning $720M/quarter in free cash flow to fund campus construction, carries $2.15B in debt, and has 70% backlog concentration in a single customer (CoreWeave), meaning a CoreWeave credit event or volume reduction would be catastrophic. Not a founder-led story; insiders sold $9M in 90 days during the 2025 run.",
+    "evidence": [
+      "Q2 FY2026 revenue $126.6M, +250% YoY; contracted backlog $16B ($11B CoreWeave, $5.5B investment-grade hyperscaler); $31B including renewal options \u2014 Applied Digital 8-K, May 2026",
+      "Polaris Forge 1 (400MW, contracted to CoreWeave), Polaris Forge 2 (200MW, new hyperscaler), Delta Forge 1 (300MW) \u2014 total contracted 1GW+ surpassed May 2026",
+      "FCF -$720M latest quarter vs -$251.6M prior year; cash $1.7B; debt $2.15B; current ratio ~4 \u2014 Simply Wall St, MEXC analysis",
+      "Insider selling: 244,593 shares for $9M in trailing 90 days; 9.5% insider ownership \u2014 Daily Political, TipRanks, May 2026",
+      "Flagged alongside Lucid as high-risk cash-burning stock by analysts (Foreign Policy Journal, June 2026)",
+      "15-year hyperscaler lease signed May 2026 extended contracted backlog to new highs \u2014 StocksToTrade, May 2026"
+    ],
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001144879/000114487926000002/apldq226earningsrelease.htm",
+      "https://stockstotrade.com/news/applied-digital-corp-apld-news-2026_05_21/",
+      "https://blog.mexc.com/finance/apld-stock-analysis-2026-is-applied-digital-s-2-15b-debt-bet-a-buy-or-a-risk/",
+      "https://www.foreignpolicyjournal.com/2026/06/01/lucid-nasdaq-lcid-applied-digital-nasdaq-apld-and-bunge-global-nyse-bg-flagged-as-high-risk-cash-burning-stocks/",
+      "https://www.foreignpolicyjournal.com/2026/05/28/applied-digital-nasdaq-apld-stock-surges-23-9-as-15-year-hyperscaler-lease-pushes-ai-campus-backlog-to-new-heights/"
+    ]
+  }
+}

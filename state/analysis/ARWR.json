@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T14:42:38.036389+00:00",
+    "source": "stage3_company_analyst"
+  },
+  "data": {
+    "ticker": "ARWR",
+    "dimension_scores": {
+      "sector_growth": 4,
+      "contracted_demand": 3,
+      "time_to_revenue": 3,
+      "founder_alignment": 2,
+      "margin_moat": 3,
+      "size_headroom": 3
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": false,
+      "related_party_backlog_share": 0.0,
+      "insider_net_selling_12m": true
+    },
+    "thesis": "ARWR is a binary clinical bet with a genuinely rich pipeline: 2H 2026 is pivotal with plozasiran Ph3 pooled data (SHASTA-3/4 + MUIR-3), ARO-MAPT Ph1 data in Alzheimer's tauopathy, and ARO-INHBE obesity data \u2014 any one of which could be a re-rating catalyst. The bear case is CEO Christopher Anzalone's 16 sells and zero buys over five years despite ~$250M in ownership, and a $10.3B market cap that prices in multiple simultaneous clinical wins before any product royalty is flowing.",
+    "evidence": [
+      "Plozasiran (severe HTG/FCS): pooled SHASTA-3 + SHASTA-4 + MUIR-3 data expected Q3 2026; supplemental US filing before year-end; potential approval 2H 2027 (TipRanks earnings call, 2026)",
+      "ARO-MAPT (Alzheimer's tau): Phase 1 data 2H 2026 \u2014 first RNAi drug targeting tauopathy CNS target (SimplyWallSt, 2026)",
+      "ARO-INHBE (obesity/MASH): dose-dependent Activin E knockdown + meaningful liver fat reduction as monotherapy and in combination with low-dose tirzepatide (BioSpace/EASL 2026)",
+      "ARO-ALK7 (adipose): 88-94% mRNA knockdown at 200mg dose at week 8 (EASL 2026 data)",
+      "$1.375B Sarepta licensing deal funds runway to 2028; revenue-growth -86% is a year-ago quarter artifact (Q1 FY2025 had $543M Sarepta upfront vs Q1 FY2026 $74M normal collaboration revenue)",
+      "CEO Anzalone: 3.79M shares (~$250M), 16 SEC Form 4 sell transactions and 0 buys over 5 years (GuruFocus insider data)"
+    ],
+    "sources": [
+      "https://www.tipranks.com/news/company-announcements/arrowhead-pharmaceuticals-earnings-call-flags-pivotal-2026",
+      "https://www.biospace.com/press-releases/arrowhead-pharmaceuticals-presents-new-clinical-data-on-rnai-based-obesity-and-mash-candidate-aro-inhbe-at-easl-2026",
+      "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-arwr/arrowhead-pharmaceuticals/news/arrowheads-expanded-2026-conference-circuit-and-phase-3-rnai",
+      "https://www.gurufocus.com/insider/32352/christopher-richard-anzalone"
+    ]
+  }
+}

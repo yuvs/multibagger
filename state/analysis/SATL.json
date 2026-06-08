@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T03:45:22.108450+00:00",
+    "source": "stage3_manual"
+  },
+  "data": {
+    "ticker": "SATL",
+    "dimension_scores": {
+      "sector_growth": 4,
+      "contracted_demand": 3,
+      "time_to_revenue": 3,
+      "founder_alignment": 2,
+      "margin_moat": 2,
+      "size_headroom": 5
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": false,
+      "related_party_backlog_share": 0.0,
+      "insider_net_selling_12m": true
+    },
+    "thesis": "Satellogic is a very early-stage option bet on high-frequency EO: revenue grew 80% YoY in Q1 2026 but absolute revenue is still only $6.1M/quarter, and the $64.8M total RPO is too small to demonstrate durable demand at scale. The $121.9M cash position and first-ever positive operating cash flow (Q1 2026) remove near-term bankruptcy risk, but the CEO has sold 1.4M shares with zero purchases over trailing 12 months. The single biggest risk is that the Merlin constellation ramp (launch Oct 2026) underdelivers on bookings and the company re-enters cash burn before reaching critical scale.",
+    "evidence": [
+      "Q1 2026 revenue $6.1M (+80% YoY); RPO $64.8M total, $29.2M within one year \u2014 Satellogic Q1 press release, May 2026",
+      "First positive operating cash flow in company history (+$0.2M in Q1 2026 vs -$4.7M Q1 2025) \u2014 GlobeNewswire, May 2026",
+      "Cash $121.9M; $90M capital raise in 2025 de-risked near-term liquidity \u2014 Seeking Alpha, finsee.ai",
+      "$18M defense contract for persistent EO monitoring (international customer) \u2014 GlobeNewswire, May 26 2026",
+      "Merlin constellation: $30M 5-year contract, first launch Oct 2026 \u2014 Satellogic Q1 earnings transcript",
+      "CEO Emiliano Kargieman sold 1.4M shares (total) in trailing 12 months, zero purchases; CFO bought 19% more shares (split signal) \u2014 GuruFocus, Simply Wall St"
+    ],
+    "sources": [
+      "https://www.globenewswire.com/news-release/2026/05/11/3292400/0/en/Satellogic-Reports-First-Quarter-2026-Financial-Results.html",
+      "https://www.globenewswire.com/news-release/2026/05/26/3301009/0/en/satellogic-secures-18-million-contract-for-persistent-earth-observation-monitoring.html",
+      "https://seekingalpha.com/article/4861272-satellogic-capital-raise-de-risks-but-the-path-to-profitability-remains-long",
+      "https://www.gurufocus.com/news/3147408/insider-sell-emiliano-kargieman-sells-294161-shares-of-satellogic-inc-satl",
+      "https://finsee.ai/earnings/satl/2026/q1/en/"
+    ]
+  }
+}

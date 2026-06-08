@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T14:42:38.036059+00:00",
+    "source": "stage3_company_analyst"
+  },
+  "data": {
+    "ticker": "IONS",
+    "dimension_scores": {
+      "sector_growth": 4,
+      "contracted_demand": 4,
+      "time_to_revenue": 5,
+      "founder_alignment": 2,
+      "margin_moat": 3,
+      "size_headroom": 3
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": false,
+      "related_party_backlog_share": 0.0,
+      "insider_net_selling_12m": true
+    },
+    "thesis": "IONS is an execution bet, not an option: the largest pure-play ASO company with 10+ approved drugs, $1B+ TTM revenue growing 87% YoY, and two independent launches planned for 2026 (olezarsen, zilganersen). The bear case is capital structure \u2014 guiding $500-550M operating loss in 2026 while building its commercial engine \u2014 and persistent insider selling with 26 sell transactions and zero buys in the past three months, suggesting management sees limited near-term price upside.",
+    "evidence": [
+      "Q1 2026: total revenue $246M (+87% YoY), commercial revenue $108M (+42% YoY); TRYNGOLZA $27M, DAWNZERA $16M, WAINUA royalties $11M (Ionis IR, Apr 2026)",
+      "FY2026 guidance raised to $875-900M revenue; non-GAAP operating loss guided $500-550M as commercial infrastructure is being built (BusinessWire, Apr 2026)",
+      "Two additional independent launches planned: olezarsen (severe hypertriglyceridemia) and zilganersen (Alexander disease \u2014 first ASO in neurology franchise) (GuruFocus, 2026)",
+      "Actual pharmaceutical gross margin ~98%; yfinance 10.9% figure is a calculation artifact using total GAAP revenue vs product COGS only \u2014 confirmed via GuruFocus and Q filings",
+      "Insider activity: 26 sell transactions in past 3 months, zero buys (Simply Wall St); no going-concern language in any 2026 filings"
+    ],
+    "sources": [
+      "https://ir.ionis.com/news-releases/news-release-details/ionis-reports-first-quarter-2026-financial-results-and",
+      "https://www.businesswire.com/news/home/20260429109051/en/Ionis-reports-first-quarter-2026-financial-results-and",
+      "https://www.gurufocus.com/news/8830922/ionis-pharmaceuticals-inc-ions-q1-2026-earnings-call-highlights-revenue-surge-and-strategic-growth-plans",
+      "https://simplywall.st/stocks/us/pharmaceuticals-biotech/nasdaq-ions/ionis-pharmaceuticals/ownership"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T04:01:41.063060+00:00",
+    "source": "stage3_manual"
+  },
+  "data": {
+    "ticker": "TEM",
+    "dimension_scores": {
+      "sector_growth": 5,
+      "contracted_demand": 5,
+      "time_to_revenue": 4,
+      "founder_alignment": 3,
+      "margin_moat": 4,
+      "size_headroom": 3
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": false,
+      "related_party_backlog_share": 0.0,
+      "insider_net_selling_12m": true
+    },
+    "thesis": "Tempus AI is an execution bet on the proprietary-data moat in precision medicine: 126% net revenue retention, $1.1B+ remaining contract value, and data agreements with 70+ pharma companies (AstraZeneca, Pfizer, Merck, Lilly, BMS) make the Data & Applications segment a compounding annuity that competitors cannot replicate without years of genomic and clinical data accumulation. The primary risk is that the diagnostics segment (84% of revenue) operates at thin margins and the company is not yet GAAP-profitable, while founder Lefkofsky has been executing large share sales under 10b5-1 plans despite retaining a 24% stake.",
+    "evidence": [
+      "Q1 2026 revenue $348.1M (+36.1% YoY); Data & Applications +40.5%; 2026 guidance $1.59-1.60B \u2014 BusinessWire, May 2026",
+      "126% Net Revenue Retention; $1.1B+ total remaining contract value at end of 2025 \u2014 TEM Q1 2026 investor letter",
+      "70+ pharma data agreements including all top-10 global pharma companies \u2014 TEM Q1 2026 earnings call",
+      "Cash $643.8M; $350M convertible notes raised May 2026 to retire $307.7M secured debt (balance sheet cleanup) \u2014 TipRanks, May 2026",
+      "Eric Lefkofsky holds 24% of company (42.77M shares, ~$4.6B insiders total); sold $35M and $11.97M tranches under 10b5-1 in trailing 12 months \u2014 StockTitan, Investing.com",
+      "EPS miss Q1 2026; company not yet GAAP profitable; gross margin on Data business significantly higher than Diagnostics (exact not disclosed)"
+    ],
+    "sources": [
+      "https://www.businesswire.com/news/home/20260505411869/en/Tempus-Reports-First-Quarter-2026-Results",
+      "https://www.sec.gov/Archives/edgar/data/0001717115/000119312526066931/tem-ex99_1.htm",
+      "https://www.tipranks.com/news/company-announcements/tempus-ai-completes-convertible-notes-offering-retires-secured-debt",
+      "https://www.stocktitan.net/sec-filings/TEM/form-4-tempus-ai-inc-insider-trading-activity-38fd9ef632e6.html",
+      "https://www.investing.com/news/transcripts/earnings-call-transcript-tempus-ai-sees-robust-revenue-growth-despite-eps-miss-in-q1-2026-93CH-4661152"
+    ]
+  }
+}

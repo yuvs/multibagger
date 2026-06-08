@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T04:13:02.129938+00:00",
+    "source": "stage3_manual"
+  },
+  "data": {
+    "ticker": "OKLO",
+    "dimension_scores": {
+      "sector_growth": 5,
+      "contracted_demand": 3,
+      "time_to_revenue": 1,
+      "founder_alignment": 3,
+      "margin_moat": 4,
+      "size_headroom": 4
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": false,
+      "related_party_backlog_share": 0.0,
+      "insider_net_selling_12m": true
+    },
+    "thesis": "Oklo is a deep-option bet: the sector tailwind is real (data center electricity demand +165% by 2030; nuclear is the only 24/7 carbon-free baseload that scales), the NRC Aurora design approval in May 2026 is a genuine regulatory moat, and $2.5B in cash provides a 15+ year runway at current burn. However the 14GW 'pipeline' conflates binding contracts with letters of intent \u2014 the only hard contracted cash is a $25M Equinix prepayment; the Switch 12GW master agreement and Meta 1.2GW partnership are promises, not revenue. The single biggest risk is that first-commercial-power slips from 2027 into the 2030s as Idaho site construction faces regulatory and supply-chain delays, which is the historical pattern for every new nuclear design.",
+    "evidence": [
+      "14GW customer pipeline: Switch 12GW (master agreement), Equinix 500MW (LOI + $25M prepayment), Meta 1.2GW Ohio campus (partnership), Nvidia (partnership) \u2014 Oklo Q1 2026 earnings call",
+      "NRC Aurora design criteria approval: May 2026 (+12% stock on announcement); combined license application submission pending H2 2026 \u2014 24/7 Wall St, Oklo newsroom",
+      "Groves Isotopes Test Reactor (INL) criticality target: July 2026 \u2014 a technical milestone, not revenue",
+      "Cash $2.5B vs ~$38M/quarter operating burn = ~65 quarters (16 years) of runway \u2014 Oklo Q1 2026 press release",
+      "CEO DeWitte + COO Cochran (co-founders, married) sold 200,000 shares June 1, 2026 under 10b5-1; COO sold $13.6M; total insider selling ~$35M in 90 days \u2014 StockTitan, Investing.com",
+      "Sam Altman stepped down as board chairman April 2025; was the primary strategic validator for the OpenAI/data-center angle \u2014 datacenter dynamics, nucnet"
+    ],
+    "sources": [
+      "https://oklo.com/newsroom/news-details/2026/Oklo-Publishes-First-Quarter-2026-Financial-Results-and-Business-Update/default.aspx",
+      "https://247wallst.com/investing/2026/05/06/oklo-advances-12-on-nrc-aurora-approval-is-this-the-ai-infrastructure-nuclear-play/",
+      "https://www.investing.com/news/insider-trading-news/oklo-coo-caroline-cochran-sells-136m-in-company-stock-93CH-4723037",
+      "https://www.stocktitan.net/sec-filings/OKLO/form-4-oklo-inc-insider-trading-activity-0bb1239f1bc0.html",
+      "https://www.heygotrade.com/en/blog/nuscale-smr-vs-oklo-which-smr-stock-wins/"
+    ]
+  }
+}

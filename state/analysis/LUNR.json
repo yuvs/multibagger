@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T03:43:55.432494+00:00",
+    "source": "stage3_manual"
+  },
+  "data": {
+    "ticker": "LUNR",
+    "dimension_scores": {
+      "sector_growth": 5,
+      "contracted_demand": 5,
+      "time_to_revenue": 4,
+      "founder_alignment": 1,
+      "margin_moat": 2,
+      "size_headroom": 3
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": false,
+      "related_party_backlog_share": 0.05,
+      "insider_net_selling_12m": true
+    },
+    "thesis": "Intuitive Machines is an option-like bet on NASA's commercial lunar program and the emerging space defense market\u2014it has a $1.1B backlog and $900M-$1B revenue guidance for 2026, but CEO Steve Altemus has sold >$40M in shares over trailing 12 months (including $31.5M in a single December 2025 transaction), and the $800M Lanteris acquisition introduces integration risk that the EPS miss in Q2 2026 suggests is not yet under control. The single biggest risk is that the stock's valuation already prices in flawless execution, while the CEO's sustained selling signals otherwise.",
+    "evidence": [
+      "Q1 2026 record revenue $186.7M; backlog $1.1B with 27% national security exposure \u2014 GlobeNewswire, May 2026",
+      "2026 revenue guidance $900M-$1B, positive adj EBITDA \u2014 IM Q1 press release",
+      "$180.4M NASA CLPS award (Nova-D lander) in Q1 2026; total new bookings $428.9M in the quarter",
+      "CEO Altemus sold 2.5M+ shares in trailing 12 months: $31.5M (Dec 2025), $9M (Jan 2026), $1.4M (Feb 2026) \u2014 Yahoo Finance, GuruFocus",
+      "Q2 2026 EPS miss; stock tumbled 8-12% on Q2 results and SpaceX IPO overhang \u2014 Meyka, Barchart, June 2026",
+      "Free cash flow -$64.6M in Q1 2026; cash $582.6M (adequate but declining at current burn rate)"
+    ],
+    "sources": [
+      "https://www.globenewswire.com/news-release/2026/05/14/3294812/0/en/intuitive-machines-reports-first-quarter-2026-financial-results-posts-record-quarterly-revenue-gross-margin-and-positive-adjusted-ebitda-along-with-record-quarter-end-backlog-of-1-.html",
+      "https://finance.yahoo.com/news/intuitive-machines-inc-lunr-ceo-230224651.html",
+      "https://www.gurufocus.com/news/4098981/insider-sell-stephen-altemus-sells-500000-shares-of-intuitive-machines-inc-lunr",
+      "https://meyka.com/blog/lunr-earnings-miss-intuitive-machines-q2-2026-disappoints-1605/",
+      "https://www.barchart.com/story/news/2339665/intuitive-machines-is-selling-off-before-the-spacex-ipo-its-a-much-needed-reset-for-lunr-stock"
+    ]
+  }
+}

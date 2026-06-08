@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T03:43:18.952200+00:00",
+    "source": "stage3_manual"
+  },
+  "data": {
+    "ticker": "PL",
+    "dimension_scores": {
+      "sector_growth": 4,
+      "contracted_demand": 5,
+      "time_to_revenue": 5,
+      "founder_alignment": 3,
+      "margin_moat": 4,
+      "size_headroom": 4
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": false,
+      "related_party_backlog_share": 0.0,
+      "insider_net_selling_12m": true
+    },
+    "thesis": "Planet Labs is an execution bet: it has the largest daily-imaging constellation (200+ satellites), has just crossed into its first profitable fiscal year (FY2026), and is converting a $906M backlog (+72% YoY) at 42% revenue growth with defense and intelligence now its fastest-growing vertical. The primary risk is that its valuation has moved ahead of fundamentals, and the CEO and CFO are both selling under 10b5-1 plans\u2014$29M net sold over trailing 12 months is a mild but real overhang.",
+    "evidence": [
+      "FY2026 revenue $308M; FY2027 guidance $415-440M (39% growth at midpoint) \u2014 Q4 FY2026 earnings call, March 2026",
+      "RPO +81% YoY to $816M; backlog +72% to $906M \u2014 Q1 FY2027 press release, June 2026",
+      "Defense & Intelligence revenue >65% YoY in Q1 FY2027, including \u20ac240M Germany deal, nine-figure Sweden contract, NATO, U.S. MDA awards",
+      "First profitable fiscal year in FY2026 (Q4 FY2026 slides, Investing.com, March 2026)",
+      "CFO sold 200,000 shares April 2026 at $35/share; insiders net sold $29M over trailing 12 months (MarketBeat, Simply Wall St)"
+    ],
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm",
+      "https://www.sec.gov/Archives/edgar/data/0001836833/000119312526257401/pl-ex99_1.htm",
+      "https://finance.yahoo.com/markets/stocks/articles/planet-labs-pbc-pl-q4-030057819.html",
+      "https://www.investing.com/news/company-news/planet-labs-q4-2026-slides-first-profitable-year-backlog-surges-79-93CH-4572057",
+      "https://www.themarketsdaily.com/2026/04/08/planet-labs-pbc-nysepl-stock-price-down-2-6-on-insider-selling.html"
+    ]
+  }
+}

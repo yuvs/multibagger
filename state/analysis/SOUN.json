@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "written_at": "2026-06-07T04:02:01.079663+00:00",
+    "source": "stage3_manual"
+  },
+  "data": {
+    "ticker": "SOUN",
+    "dimension_scores": {
+      "sector_growth": 4,
+      "contracted_demand": 4,
+      "time_to_revenue": 3,
+      "founder_alignment": 2,
+      "margin_moat": 2,
+      "size_headroom": 4
+    },
+    "qualitative_flags": {
+      "going_concern_language_present": false,
+      "related_party_backlog_share": 0.1,
+      "insider_net_selling_12m": true
+    },
+    "thesis": "SoundHound is a high-variance option bet: it has genuine contracted demand ($1.2B revenue backlog) and 52% revenue growth, but its moat is under direct attack \u2014 Nvidia sold its entire stake in late 2024, then launched its own drive-thru voice AI product directly competing with SoundHound's restaurant vertical, and insiders have executed 18 sales with zero purchases in the last six months. The single biggest risk is that foundation-model providers (Nvidia, OpenAI, Google) commoditize the voice AI interface layer before SoundHound achieves the scale needed to sustain its cash burn ($29M/quarter FCF negative).",
+    "evidence": [
+      "Q1 2026 revenue $44.2M (+52% YoY); 2026 guidance $225-260M; revenue backlog $1.2B \u2014 SoundHound investor relations, May 2026",
+      "Gross margin 40.6% in Q1 2026; net loss ~$25M; FCF -$29.3M/quarter; cash $215.6M (~7 quarters at current burn) \u2014 SOUN Form 8-K, May 2026",
+      "Nvidia sold entire SOUN stake in late 2024 and launched competing restaurant drive-thru voice AI \u2014 Motley Fool, Nasdaq, 2024-2025",
+      "18 insider sales, zero purchases in trailing 6 months \u2014 Simply Wall St, MarketBeat, June 2026",
+      "Legal probes re: goodwill from Amelia and SYNQ3 acquisitions, delayed SEC filings; $300M ATM shelf registered \u2014 StocksToTrade, June 2026",
+      "Automotive OEM contracts (Stellantis, Hyundai) and restaurant chains (White Castle, Jersey Mike's) provide near-term revenue lock-in \u2014 SoundHound corporate materials"
+    ],
+    "sources": [
+      "https://investors.soundhound.com/news-releases/news-release-details/soundhound-ai-reports-record-q1-revenue-442-million-52",
+      "https://www.sec.gov/Archives/edgar/data/0001840856/000184085626000012/soun-20260507ex991earnings.htm",
+      "https://www.nasdaq.com/articles/should-you-buy-soundhound-ai-stock-after-its-64-drop-recent-move-nvidia-might-hold-answer",
+      "https://stockstotrade.com/news/soundhound-ai-inc-soun-news-2026_06_05/",
+      "https://www.fool.com/investing/2025/07/04/soundhound-ai-stock-plummeted-53-nvidia-reason-why/"
+    ]
+  }
+}
